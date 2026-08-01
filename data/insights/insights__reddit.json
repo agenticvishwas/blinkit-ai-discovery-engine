@@ -1,0 +1,268 @@
+[
+  {
+    "research_question": "Why do users repeatedly buy from the same categories?",
+    "insights": [],
+    "note": "No themes mapped to this question."
+  },
+  {
+    "research_question": "What prevents users from exploring new categories?",
+    "insights": [
+      {
+        "statement": "The available evidence for this question is almost entirely investor/stock-market discourse (Reddit threads about Zomato/Blinkit earnings, valuation, and stock movements) rather than end-user commentary about category exploration behavior, so it does not directly explain what prevents users from trying new categories on the app.",
+        "strength": "weak",
+        "reasoning": "All 8 example quotes and the broader 347-item theme are focused on financial performance, EBITDA, stock price reactions, and Goldman Sachs valuation commentary — this is market/analyst framing, not consumer product-usage feedback. There is no mention of in-app friction, category discovery UX, pricing, trust, or need-based barriers that would typically explain non-exploration of new categories.",
+        "supporting_quote_ids": [
+          "reddit_10xxwm2",
+          "reddit_10yeflo",
+          "reddit_12tw5hz",
+          "reddit_131nyi3",
+          "reddit_17eowxi",
+          "reddit_1bocipb",
+          "reddit_1ce3amq",
+          "reddit_1ce3cbv"
+        ],
+        "example_quotes": [
+          {
+            "id": "reddit_10xxwm2",
+            "text": "Zomato bumper profits in food deliver?! And 75% YoY revenue growth! Holy shit! Zomato has just declared a bumper profit in it's food delivery business, the only loss is from its Blinkit aquisition costs, and has even declared a 75% revenue increase! What the actual fuck! You think we're going to see",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/10xxwm2/zomato_bumper_profits_in_food_deliver_and_75_yoy/",
+            "rating": null
+          },
+          {
+            "id": "reddit_10yeflo",
+            "text": "Blinkit? So Zomato came out with q3 results and are saying core business is editda positive. Blinkit went from integral acquisition and growth avenue to non core business in 6 months and no one is batting an eye??? Zomato management dumped a few thousand crores on what is clearly a related party tra",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/10yeflo/blinkit/",
+            "rating": null
+          },
+          {
+            "id": "reddit_12tw5hz",
+            "text": "What's happening on the zomato counter? There were some negative news of blinkit and strike. Yet, the stock has moved positively this week in anticipation of good quarterly results I guess? Is it speculation or is there some credible information going around?",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/12tw5hz/whats_happening_on_the_zomato_counter/",
+            "rating": null
+          },
+          {
+            "id": "reddit_131nyi3",
+            "text": "Zomato had a good run. I know there is a general disdain in the sub for such stocks. There were reports of bulk trade happening in the space. Blinkit is still a sword hanging high over zomato head.",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/131nyi3/zomato_had_a_good_run/",
+            "rating": null
+          },
+          {
+            "id": "reddit_17eowxi",
+            "text": "Q2 FY24 Earnings Insights- Dmart/Jio Financial/Paytm/Astral/ Havells/ Bandhan Bank/ ITC **Own views- not borrowed from other analyst/ brokerages** &amp;#x200B; **Dmart H2 FY24 Results Insights** consolidated Revenue 19.7% up, PAT down 9% Same store sales growth 8.6% YOY **Store additions H1 12 nos o",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/17eowxi/q2_fy24_earnings_insights_dmartjio/",
+            "rating": null
+          },
+          {
+            "id": "reddit_1bocipb",
+            "text": "DMart, Naukri and Zomata Hi All, I have around 38 stocks and I wanna trim it down to around 30 stocks. I am thinking of selling few stocks among the below: DMART (3% up from buying price), NAUKRI(8% up), Indiamart (0%) Zomato (50% up) Prince Pipe (11% down) I am not in hurry and can hold if future p",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/1bocipb/dmart_naukri_and_zomata/",
+            "rating": null
+          },
+          {
+            "id": "reddit_1ce3amq",
+            "text": "Blinkit is now valuable more than Zomato: Goldman Sachs News Source: [link]",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/1ce3amq/blinkit_is_now_valuable_more_than_zomato_goldman/",
+            "rating": null
+          },
+          {
+            "id": "reddit_1ce3cbv",
+            "text": "Blinkit is now more valuable than parent company Zomato: Goldman Sachs News Source: [link]",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/1ce3cbv/blinkit_is_now_more_valuable_than_parent_company/",
+            "rating": null
+          }
+        ],
+        "source_diversity": 1
+      },
+      {
+        "statement": "A recurring narrative in this dataset is uncertainty/skepticism about Blinkit's business viability and its shifting status within Zomato (e.g., described as moving from 'core' to 'non-core' business, being called 'a sword hanging over Zomato's head'), which could indirectly signal market-level doubt about the platform's long-term investment in expansion — but this is inferential and not evidence of actual user-level category-adoption barriers.",
+        "strength": "weak",
+        "reasoning": "Quotes like reddit_10yeflo and reddit_131nyi3 show investor concern/uncertainty about Blinkit's strategic prioritization, which is a plausible upstream factor affecting how aggressively new categories are built/marketed, but the theme provides no direct user quotes linking this to actual reluctance to explore categories.",
+        "supporting_quote_ids": [
+          "reddit_10yeflo",
+          "reddit_131nyi3",
+          "reddit_1ce3amq"
+        ],
+        "example_quotes": [
+          {
+            "id": "reddit_10yeflo",
+            "text": "Blinkit? So Zomato came out with q3 results and are saying core business is editda positive. Blinkit went from integral acquisition and growth avenue to non core business in 6 months and no one is batting an eye??? Zomato management dumped a few thousand crores on what is clearly a related party tra",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/10yeflo/blinkit/",
+            "rating": null
+          },
+          {
+            "id": "reddit_131nyi3",
+            "text": "Zomato had a good run. I know there is a general disdain in the sub for such stocks. There were reports of bulk trade happening in the space. Blinkit is still a sword hanging high over zomato head.",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/131nyi3/zomato_had_a_good_run/",
+            "rating": null
+          },
+          {
+            "id": "reddit_1ce3amq",
+            "text": "Blinkit is now valuable more than Zomato: Goldman Sachs News Source: [link]",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/1ce3amq/blinkit_is_now_valuable_more_than_zomato_goldman/",
+            "rating": null
+          }
+        ],
+        "source_diversity": 1
+      },
+      {
+        "statement": "No evidence in this theme addresses user-facing barriers (e.g., trust, pricing, awareness, UI friction, need recognition) that typically drive category-expansion reluctance; a separate research pull focused on customer/user reviews (not investor/Reddit-stock discussion) is needed to answer this research question with confidence.",
+        "strength": "weak",
+        "reasoning": "The entire item set is sourced from Reddit and centers on stock/earnings talk; without any consumer-experience quotes, any claim about what stops users from exploring new categories would be speculative and unsupported by this evidence base.",
+        "supporting_quote_ids": [
+          "reddit_1bocipb",
+          "reddit_17eowxi"
+        ],
+        "example_quotes": [
+          {
+            "id": "reddit_1bocipb",
+            "text": "DMart, Naukri and Zomata Hi All, I have around 38 stocks and I wanna trim it down to around 30 stocks. I am thinking of selling few stocks among the below: DMART (3% up from buying price), NAUKRI(8% up), Indiamart (0%) Zomato (50% up) Prince Pipe (11% down) I am not in hurry and can hold if future p",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/1bocipb/dmart_naukri_and_zomata/",
+            "rating": null
+          },
+          {
+            "id": "reddit_17eowxi",
+            "text": "Q2 FY24 Earnings Insights- Dmart/Jio Financial/Paytm/Astral/ Havells/ Bandhan Bank/ ITC **Own views- not borrowed from other analyst/ brokerages** &amp;#x200B; **Dmart H2 FY24 Results Insights** consolidated Revenue 19.7% up, PAT down 9% Same store sales growth 8.6% YOY **Store additions H1 12 nos o",
+            "source": "reddit",
+            "url": "https://reddit.com/r/IndianStreetBets/comments/17eowxi/q2_fy24_earnings_insights_dmartjio/",
+            "rating": null
+          }
+        ],
+        "source_diversity": 1
+      }
+    ],
+    "theme_names": [
+      "Competitive Market Positioning"
+    ]
+  },
+  {
+    "research_question": "How do users discover products today?",
+    "insights": [],
+    "note": "No themes mapped to this question."
+  },
+  {
+    "research_question": "What role do habits play in shopping behavior?",
+    "insights": [],
+    "note": "No themes mapped to this question."
+  },
+  {
+    "research_question": "What information do users need before trying a new category?",
+    "insights": [],
+    "note": "No themes mapped to this question."
+  },
+  {
+    "research_question": "What frustrations emerge repeatedly?",
+    "insights": [
+      {
+        "statement": "Users perceive Blinkit's checkout flow as employing dark patterns (e.g., forced/pre-selected tipping) that reduce trust, with some explicitly citing this as a reason for churn ('I have stopped using blinkit, because of all these crazy dark patterns').",
+        "strength": "moderate",
+        "reasoning": "Multiple independent reddit threads (3 of 4 items) raise dark pattern concerns and one explicitly links it to platform abandonment, but the sample is small (4 items, single source) and one quote (maj6xu6) actually pushes back saying they don't see a forced tip, indicating inconsistency in experience or resolution over time.",
+        "supporting_quote_ids": [
+          "reddit_1h5rzgn",
+          "reddit_majoctq",
+          "reddit_maj6xu6"
+        ],
+        "example_quotes": [
+          {
+            "id": "reddit_1h5rzgn",
+            "text": "How to Protect Yourself from Dark Patterns in Apps ( Ola, Uber, Zepto, Zomato, Blinkit, Rapido)",
+            "source": "reddit",
+            "url": "https://reddit.com/r/bangalore/comments/1h5rzgn/how_to_protect_yourself_from_dark_patterns_in/",
+            "rating": null
+          },
+          {
+            "id": "reddit_majoctq",
+            "text": "I have stopped using blinkit, because of all these crazy dark patterns they keep pushing. And well, the difference in pricing on different devices, is really shameful.",
+            "source": "reddit",
+            "url": "https://reddit.com/r/bangalore/comments/1iftmlo/blinkit_mandatory_tip/majoctq/",
+            "rating": null
+          },
+          {
+            "id": "reddit_maj6xu6",
+            "text": "Op, can you share a screenshot of the total, or the invoice if this is an older order on which you just noticed the forced tip? I ask because [this]([link] is what I see right now on the checkout page of blinkit. No sign of a forced tip. And I have a feeling I know what has happened here. You have t",
+            "source": "reddit",
+            "url": "https://reddit.com/r/bangalore/comments/1iftmlo/blinkit_mandatory_tip/maj6xu6/",
+            "rating": null
+          }
+        ],
+        "source_diversity": 1
+      },
+      {
+        "statement": "Device-based price discrimination (different prices shown on different devices) is called out specifically as 'shameful' and is a distinct trust-eroding pattern separate from general dark-pattern complaints.",
+        "strength": "weak",
+        "reasoning": "Only one direct quote (majoctq) explicitly names device-based pricing discrimination; a second quote (miaylux) discusses 'dynamic discounts' as a legal business practice, suggesting some users rationalize this behavior rather than universally condemning it, so evidence is mixed and thin.",
+        "supporting_quote_ids": [
+          "reddit_majoctq",
+          "reddit_miaylux"
+        ],
+        "example_quotes": [
+          {
+            "id": "reddit_majoctq",
+            "text": "I have stopped using blinkit, because of all these crazy dark patterns they keep pushing. And well, the difference in pricing on different devices, is really shameful.",
+            "source": "reddit",
+            "url": "https://reddit.com/r/bangalore/comments/1iftmlo/blinkit_mandatory_tip/majoctq/",
+            "rating": null
+          },
+          {
+            "id": "reddit_miaylux",
+            "text": "No one defending the company here, just trying to explain to you dynamic discounts have been a thing since ages old and never been illegal or unethical, it's a business's Choice. If you don't like it vote with your wallet and stop using them and giving them your business. I find it hypothetical that",
+            "source": "reddit",
+            "url": "https://reddit.com/r/india/comments/1jdfyl6/isnt_this_unethical/miaylux/",
+            "rating": null
+          }
+        ],
+        "source_diversity": 1
+      },
+      {
+        "statement": "There is some disagreement among users themselves about whether these practices (forced tips, dynamic pricing) constitute genuine manipulation or standard/legal business practice, suggesting the 'dark pattern' framing is contested rather than universally accepted.",
+        "strength": "weak",
+        "reasoning": "reddit_maj6xu6 disputes seeing a forced tip and reddit_miaylux defends dynamic discounts as legal and long-standing, showing the frustration theme is not uniformly held across the small evidence set.",
+        "supporting_quote_ids": [
+          "reddit_maj6xu6",
+          "reddit_miaylux"
+        ],
+        "example_quotes": [
+          {
+            "id": "reddit_maj6xu6",
+            "text": "Op, can you share a screenshot of the total, or the invoice if this is an older order on which you just noticed the forced tip? I ask because [this]([link] is what I see right now on the checkout page of blinkit. No sign of a forced tip. And I have a feeling I know what has happened here. You have t",
+            "source": "reddit",
+            "url": "https://reddit.com/r/bangalore/comments/1iftmlo/blinkit_mandatory_tip/maj6xu6/",
+            "rating": null
+          },
+          {
+            "id": "reddit_miaylux",
+            "text": "No one defending the company here, just trying to explain to you dynamic discounts have been a thing since ages old and never been illegal or unethical, it's a business's Choice. If you don't like it vote with your wallet and stop using them and giving them your business. I find it hypothetical that",
+            "source": "reddit",
+            "url": "https://reddit.com/r/india/comments/1jdfyl6/isnt_this_unethical/miaylux/",
+            "rating": null
+          }
+        ],
+        "source_diversity": 1
+      }
+    ],
+    "theme_names": [
+      "Dark Patterns & Manipulative UX"
+    ]
+  },
+  {
+    "research_question": "Which user segments are more likely to experiment?",
+    "insights": [],
+    "note": "No themes mapped to this question."
+  },
+  {
+    "research_question": "What unmet needs emerge consistently across discussions?",
+    "insights": [],
+    "note": "No themes mapped to this question."
+  }
+]

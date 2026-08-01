@@ -1,0 +1,64 @@
+{
+  "triangulation": {
+    "total_insights": 6,
+    "triangulated": 0,
+    "triangulation_rate": 0.0
+  },
+  "rating_correlation": {
+    "global_avg_rating": null,
+    "checks": [],
+    "pass_rate": null
+  },
+  "self_consistency": {
+    "sample_size": 20,
+    "avg_jaccard_agreement": 0.05888888888888889
+  },
+  "counter_evidence": [
+    {
+      "statement": "The available evidence for this question is almost entirely investor/stock-market discourse (Reddit ",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_1ifvink",
+        "reddit_1hrunjo",
+        "reddit_mo2vocc",
+        "reddit_1i2nhtn"
+      ],
+      "explanation": "These items contain end-user commentary about exploring and trying different features/categories on Blinkit and related apps. Item reddit_1ifvink discusses trying Blinkit's creative packaging feature, reddit_1hrunjo and reddit_mo2vocc mention users noticing/trying new services (ambulance and FIR delivery), and reddit_1i2nhtn involves users exploring what to do with paper bags from deliveries. These represent direct end-user experiences with category/feature exploration rather than investor/stock-market discourse, which directly contradicts the insight's claim that available evidence is \"almost entirely investor/stock-market discourse\" with no end-user commentary about category exploration behavior."
+    },
+    {
+      "statement": "A recurring narrative in this dataset is uncertainty/skepticism about Blinkit's business viability a",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "The insight focuses on corporate-level narratives about Blinkit's business viability and its status within Zomato's portfolio — specifically skepticism about whether the company is truly committed to expansion, framed through corporate discourse (e.g., \"core vs. non-core,\" \"sword hanging over Zomato's head\"). The insight explicitly notes this is \"inferential and not evidence of actual user-level category-adoption barriers.\"\n\nExamining the candidate items: they contain user-level experiences (late deliveries, service quality complaints, pricing, refund issues, data concerns), competitive comparisons with other quick-commerce platforms, and general sentiment about Blinkit's operations. While several items express dissatisfaction with Blinkit's service (items like reddit_mkk530b, reddit_mgv6h97, reddit_mlzashk), none of these address or contradict the specific insight about corporate uncertainty regarding Blinkit's business viability or its strategic status within Zomato. \n\nItem reddit_1ce3amq mentions Blinkit's valuation exceeding Zomato according to Goldman Sachs, which could tangentially relate to business viability, but it doesn't directly contradict the narrative of skepticism — skepticism can coexist with high valuations in market discourse.\n\nNone of the items reference business model concerns, shifting corporate strategy, or doubt about Zomato's commitment to Blinkit's expansion at the portfolio level."
+    },
+    {
+      "statement": "No evidence in this theme addresses user-facing barriers (e.g., trust, pricing, awareness, UI fricti",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "None of the candidate items contradict the stated insight. The insight claims that evidence in this theme does NOT address user-facing barriers like trust, pricing, awareness, UI friction, or need recognition. \n\nExamining the items: Most discuss usage frequency (m84vr26, m854wmr), product quality issues (1izjqaf, mpv638c), consumer complaints (1i0cd5q), pricing (m85x0cv), and miscellaneous comments about availability and service quality. While some items touch on trust-related issues (1i0cd5q regarding unresolved complaints, 1hengxz regarding a scam alert, mlp1t4f mentioning delivery concerns), these are isolated Reddit comments rather than systematic evidence from customer/user reviews that would comprehensively address user-facing barriers to category expansion.\n\nThe insight's core assertion—that a separate research pull focused on customer/user reviews is needed—is not contradicted by any of these items. The items do not provide the systematic, customer-focused evidence on barriers that the insight says is missing from the current theme analysis."
+    },
+    {
+      "statement": "Users perceive Blinkit's checkout flow as employing dark patterns (e.g., forced/pre-selected tipping",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "None of the candidate items contradict the insight about Blinkit's dark patterns in checkout flow (forced/pre-selected tipping) reducing trust and causing churn. While several items mention Blinkit and Zepto, they address different issues: product quality (grapes weighing less, empty boxes, old products sold as new), billing/price inflation at checkout, GPS/call log recording, and general service comparisons. Item [reddit_1jy26rd] mentions \"hidden fees\" which could relate to dark patterns but doesn't specifically address tipping or trust reduction from dark patterns. The insight specifically concerns perceived dark pattern design in checkout causing churn, and no candidate item directly contradicts this claim."
+    },
+    {
+      "statement": "Device-based price discrimination (different prices shown on different devices) is called out specif",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "None of the candidate items contain any mention or discussion of device-based price discrimination (showing different prices on different devices). The items discuss various other aspects of quick commerce apps like Blinkit and Zepto, including: delivery services, discounts, product expiry concerns, pricing comparisons between brands, order failures, and general app experiences. However, none of them specifically address or contradict the insight about device-based price discrimination being a distinct trust-eroding pattern that is called out as 'shameful'. Therefore, there is no counter-evidence to the stated insight."
+    },
+    {
+      "statement": "There is some disagreement among users themselves about whether these practices (forced tips, dynami",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_mpj7t80",
+        "reddit_1gn9l1r",
+        "reddit_mqk99cx"
+      ],
+      "explanation": "These items provide concrete examples of users criticizing specific pricing practices (inflated MRP prices, hidden GST charges causing price increases) as problematic, which suggests they view these as manipulative rather than standard/acceptable business practices. This contradicts the insight's claim that there is \"disagreement among users themselves\" about whether such practices constitute genuine manipulation - instead, these users appear to have a clear negative stance toward what they perceive as deceptive pricing tactics. The items show user criticism rather than contested framing."
+    }
+  ],
+  "human_spot_check": "See spotcheck_worksheet.csv — fill in manually, then compute agreement rate."
+}

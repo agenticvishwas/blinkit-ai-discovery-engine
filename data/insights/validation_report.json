@@ -1,0 +1,364 @@
+{
+  "triangulation": {
+    "total_insights": 24,
+    "triangulated": 11,
+    "triangulation_rate": 0.4583333333333333
+  },
+  "rating_correlation": {
+    "global_avg_rating": 3.2355371900826446,
+    "checks": [
+      {
+        "statement": "Repeat category purchasing is primarily driven by convenience and speed of fulfillment (fast/reliabl",
+        "insight_avg_rating": 5.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": false,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Price sensitivity and necessity (rather than brand preference) underlie some repeat category purchas",
+        "insight_avg_rating": 3.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Prior negative quality/reliability experiences (poor produce quality, defective electronics, non-ref",
+        "insight_avg_rating": 1.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Blinkit's broad product variety/range (across categories like household items, produce e.g. mango va",
+        "insight_avg_rating": 5.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": false,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Speed and convenience are the primary drivers converting one-off Blinkit purchases into repeat, habi",
+        "insight_avg_rating": 5.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": false,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "For a subset of highly engaged users, Blinkit has moved beyond convenience into genuine behavioral d",
+        "insight_avg_rating": 5.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": false,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Before trying a new category (especially electronics/appliances), users want explicit upfront clarit",
+        "insight_avg_rating": 2.33,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Users need reassurance about defect/quality recourse (e.g., what happens if a product arrives damage",
+        "insight_avg_rating": 1.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "The evidence suggests category-specific return terms (e.g., electronics being non-returnable) are no",
+        "insight_avg_rating": 1.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Refund and dispute resolution is the most acute and systemic frustration: customers report being den",
+        "insight_avg_rating": 1.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Product integrity issues—especially rotten/wilted produce, underweight items, and counterfeit/fake g",
+        "insight_avg_rating": 1.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Users perceive pricing as opaque and inflated relative to local markets/competitors, citing hidden d",
+        "insight_avg_rating": 3.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "The available evidence does not clearly identify specific user segments (e.g., by age, city, income,",
+        "insight_avg_rating": 5.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": false,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Negative experiences such as unexplained order cancellations may be a trigger for users to seek out ",
+        "insight_avg_rating": 1.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": true,
+        "consistent_with_ratings": true
+      },
+      {
+        "statement": "Positive, satisfied users (rating=5, praising speed/UX/reliability) do not show evidence of active e",
+        "insight_avg_rating": 5.0,
+        "global_avg_rating": 3.24,
+        "flagged_as_negative_themed": false,
+        "consistent_with_ratings": true
+      }
+    ],
+    "pass_rate": 1.0
+  },
+  "self_consistency": {
+    "sample_size": 20,
+    "avg_jaccard_agreement": 0.4029761904761905
+  },
+  "counter_evidence": [
+    {
+      "statement": "Repeat category purchasing is primarily driven by convenience and speed of fulfillment (fast/reliabl",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13787681394",
+        "appstore_14219375578",
+        "play_f3340a94-5eea-4c46-871d-156703fef7c2",
+        "reddit_m85x0cv",
+        "appstore_12989611316"
+      ],
+      "explanation": "These items contradict the insight by emphasizing price comparison and active deliberation as drivers of repeat purchases, rather than convenience/speed. Users explicitly highlight \"low prices\" as a primary reason (appstore_13787681394: \"low prices thanks blinkit\"), price consciousness (reddit_m85x0cv: \"you'll get a cheap price\"), and affordability (play_f3340a94-5eea-4c46-871d-156703fef7c2: \"affordable price\"). While the insight claims repeat purchasing is driven by convenience/delivery speed, these items suggest users are actively comparing prices and selecting Blinkit based on cost, indicating deliberate decision-making rather than habitual reordering driven solely by convenience."
+    },
+    {
+      "statement": "Discount-seeking behavior reinforces repeat purchasing within specific categories, but restrictions ",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_mnyajvk",
+        "play_e105dd04-e328-4464-a56f-af2f0907c0b2",
+        "reddit_1jrg48a"
+      ],
+      "explanation": "These items directly contradict the insight's mechanism. The insight claims discount-seeking behavior drives repeat purchasing, but reddit_mnyajvk explicitly describes Zepto's coupon system as manipulative (instant stock outs when getting discounts, high traffic alerts for discount items), suggesting the platform is actively creating friction with discounts rather than using them for loyalty. play_e105dd04-e328-4464-a56f-af2f0907c0b2 shows users leaving the platform (Blinkit) due to price concerns unrelated to coupon restrictions—indicating retention loss happens for other reasons. reddit_1jrg48a documents users comparing prices across platforms (Zepto vs Blinkit), which aligns with cross-platform comparison, but the trigger is price transparency rather than coupon restrictions on staples. Additionally, reddit_mnyajvk specifically mentions \"BS coupons\" as a scam mechanism, undermining the assumption that discount-seeking reinforces loyalty—instead, it creates distrust and platform-switching behavior."
+    },
+    {
+      "statement": "Price sensitivity and necessity (rather than brand preference) underlie some repeat category purchas",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13575780035",
+        "appstore_13120891989",
+        "reddit_mjcmtox"
+      ],
+      "explanation": "These items contradict the insight in key ways: (1) \"appstore_13575780035\" (\"Fast delivery Fast and good\") represents satisfaction with the service itself, not driven by necessity or lack of alternatives. (2) \"appstore_13120891989\" shows a customer upgrading their rating after receiving free replacement, indicating satisfaction with problem resolution and service quality rather than compulsion due to lack of offers. (3) \"reddit_mjcmtox\" explicitly mentions finding Blinkit cheaper and faster than competitors with flat ~10 INR fees, suggesting value proposition and competitive advantage as reasons for repeat use, rather than 'majburi' or lack of alternatives. These items suggest some users are driven by actual service quality and value, not merely necessity or limited options."
+    },
+    {
+      "statement": "Prior negative quality/reliability experiences (poor produce quality, defective electronics, non-ref",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13120891989"
+      ],
+      "explanation": "This item directly contradicts the insight. The user had a negative experience (one-star rating) but revised it to five stars after receiving a free replacement. This demonstrates that a single bad experience did NOT lead to generalized distrust - instead, the user's confidence was restored through positive resolution, showing they are willing to continue using Blinkit despite the initial problem."
+    },
+    {
+      "statement": "Deep-rooted cultural and social preference for local/offline vendors — reinforced by family and comm",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "play_72766385-0356-4cac-9965-915725a93356",
+        "play_e4fd4409-4b77-4c69-99aa-a937a5ffab18",
+        "play_b862c64a-c902-45e6-bc44-8a58c7e9df4e",
+        "play_a5505db4-60e3-4855-bffa-fe09374edd28"
+      ],
+      "explanation": "These items show users actively adopting and praising quick-commerce apps (Blinkit), describing them as \"best app,\" \"excellent service,\" and \"very fast.\" This contradicts the insight's claim that deep-rooted cultural/social preference for local vendors acts as a non-product barrier preventing exploration of quick-commerce apps. These positive app reviews demonstrate users are indeed exploring and adopting these new categories, suggesting the barrier is either not as strong as claimed or these users have overcome it—which is inconsistent with a \"deep-rooted\" barrier that operates \"independent of price or convenience.\""
+    },
+    {
+      "statement": "Users show curiosity about novel categories (silver coins, printouts, ambulances, plants, fashion) b",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13781052014",
+        "reddit_1kcwafs",
+        "reddit_1izjqaf",
+        "mouthshut_blinkit-review-mlqttrpqlnp",
+        "reddit_mnyajvk",
+        "reddit_mpp8qj0"
+      ],
+      "explanation": "These items contradict the insight by demonstrating that the barrier is NOT primarily lack of trust/education signals about novel categories, but rather **active dissatisfaction with product quality, service failures, and fraudulent practices**. The users are not tentatively exploring novel categories with uncertainty—they are expressing strong negative experiences: defective products with no refunds, maggot-infested items, rotten groceries, unresponsive customer support, fraud allegations, and scam tactics (hidden charges, fake coupons, stock-outs). These represent failures in trust and service delivery, not lack of education about novel product categories. The barrier here is poor execution and customer experience, not uncertainty about how to use novel items."
+    },
+    {
+      "statement": "Users discover and evaluate products through active cross-platform comparison, checking multiple app",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_mnzglad",
+        "reddit_ma85o02",
+        "mouthshut_blinkit-review-srnoortsrop",
+        "appstore_13905878320"
+      ],
+      "explanation": "These items contradict the insight about multi-app cross-platform comparison being the primary discovery method. They describe users finding value in single-platform usage without explicit comparison behavior: reddit_mnzglad mentions being \"spoilt with Swiggy, Zomato, Blinkit and Zepto\" as available options in a location (awareness of presence, not active comparison), reddit_ma85o02 simply lists that apps are available (listing, not comparison), mouthshut_blinkit-review-srnoortsrop discusses using \"Blinkit for quick grocery deliveries for the past few months\" suggesting sustained single-platform usage, and appstore_13905878320 gives a positive experience with just Blinkit without mentioning comparison with other apps. These suggest users may rely on single platforms or availability/convenience rather than systematically comparing across multiple apps."
+    },
+    {
+      "statement": "Blinkit's broad product variety/range (across categories like household items, produce e.g. mango va",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_m91jm4z"
+      ],
+      "explanation": "The item \"reddit_m91jm4z\" contradicts the insight about Blinkit's broad product variety driving discovery and encouraging users to shop within the app. The user explicitly tried to pitch Blinkit to their parents as an alternative to a local vegetable shop (mentioning kottambari soppu and chicken fry masale - specific local produce items), but was rejected. This suggests that Blinkit's product range may not be perceived as broad enough to fulfill all grocery and produce discovery needs, particularly for specific local/niche items, contradicting the insight that broad variety encourages discovery within the app rather than looking elsewhere."
+    },
+    {
+      "statement": "Product discovery/purchasing is still split between quick-commerce apps and traditional channels (ki",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "None of the candidate items contradict the stated insight. The insight claims that users maintain hybrid routines between quick-commerce apps and traditional channels rather than fully shifting to apps like Blinkit. The candidate items do not provide evidence that contradicts this. Instead, they discuss: product quality/packaging issues with quick-commerce apps (appstore_12973374645, mouthshut_blinkit-review-plospulsrop), price comparisons between apps (reddit_mkhkgk9, reddit_mgz3nmc, reddit_1jrg48a), user experiences with Blinkit, and general app feedback. Notably, reddit_mkjcxvz explicitly supports the insight by mentioning \"I buy from the local market too\" - showing hybrid usage patterns. No items suggest users have completely abandoned traditional channels in favor of apps, which would be the actual contradiction to the insight."
+    },
+    {
+      "statement": "Speed and convenience are the primary drivers converting one-off Blinkit purchases into repeat, habi",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13983811685",
+        "appstore_13716175855",
+        "appstore_14021093372",
+        "appstore_14158125803"
+      ],
+      "explanation": "These items directly contradict the insight that speed and convenience are the primary drivers of repeat usage. They highlight service failures (unavailable in many areas, delivery delays, cash payment issues, and order errors/rotten items) that would significantly increase friction and reduce the likelihood of habitual usage. The insight assumes seamless, frictionless transactions, but these items show that inconsistent service quality creates friction that undermines conversion to repeat, habitual usage."
+    },
+    {
+      "statement": "For a subset of highly engaged users, Blinkit has moved beyond convenience into genuine behavioral d",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "None of the candidate items directly contradict the insight about behavioral dependency and habit formation among highly engaged users. While several items discuss practical usage patterns (mixed experiences, fast service, pricing concerns), none explicitly challenge the core claim that some users have developed strong dependency or routine behavior. Items like [appstore_14334989623] (\"Everyday app\") and [appstore_14083964958] (expressing love for the app) actually align with the insight. The negative reviews focus on service quality issues and pricing rather than disputing the existence of habitual, dependent usage among engaged users. No item suggests that users don't or can't develop such dependency."
+    },
+    {
+      "statement": "Habitual usage appears to create default/inertia effects beyond product choice — e.g., users note th",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "None of the candidate items directly contradict the insight about habitual usage creating default/inertia effects and sticky defaults (like tipping amounts) being reinforced by app design. The items cover various aspects of Blinkit's service including: general praise for service quality, phone number options, product handling and packing issues, customer service complaints, pricing comparisons, double-charging errors, replacement policies, and comments about restaurant vs. grocery models. While some items critique the app's functionality and service quality, none of them specifically address or contradict the mechanism described in the insight—that apps deliberately retain user settings (like tipping amounts) as sticky defaults that discourage active reconsideration and reinforce habitual interaction patterns through design choices."
+    },
+    {
+      "statement": "Before trying a new category (especially electronics/appliances), users want explicit upfront clarit",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13142788341",
+        "mouthshut_blinkit-review-nnrslpprsop"
+      ],
+      "explanation": "These items reflect user frustration with transaction and service failures, but they don't directly address the specific insight about return/exchange clarity for new product categories. Item appstore_13142788341 describes payment failures and lack of clarity on refund processes, while mouthshut_blinkit-review-nnrslpprsop discusses wrong delivery address. Neither explicitly contradicts the insight about upfront clarity on returnable/exchangeable items for electronics/appliances - they address different service issues (payment processing, delivery accuracy). The remaining items are about grocery spending, delivery packaging, tips, service quality, and general app usage - none of which engage with the return/exchange disclosure theme at all."
+    },
+    {
+      "statement": "Users need reassurance about defect/quality recourse (e.g., what happens if a product arrives damage",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13916623600",
+        "appstore_13139359983",
+        "reddit_m7e89a6"
+      ],
+      "explanation": "The insight states that users need reassurance about defect/quality recourse and that post-purchase denial of returns is perceived as trust-breaking. However, these items contradict this by showing positive experiences without mentioning concerns about return policies or quality recourse. Item appstore_13916623600 mentions \"Only return policy of items have to be elaborated\" suggesting they want clarity but still view it as well-managed. Item appstore_13139359983 praises the service as \"life changing\" with high-quality ingredients with no mention of return/defect concerns. Item reddit_m7e89a6 highlights sealed packaging quality assurance without expressing concerns about recourse. These suggest some users are satisfied without explicit quality/return assurances, contradicting the absolute framing of the insight."
+    },
+    {
+      "statement": "The evidence suggests category-specific return terms (e.g., electronics being non-returnable) are no",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13916623600"
+      ],
+      "explanation": "Item appstore_13916623600 directly addresses return policy communication (\"Only return policy of items have to be eloborated\"), which contradicts the insight's claim that category-specific return terms are not well communicated. This positive review explicitly identifies return policy elaboration as a needed improvement, suggesting the user expected or needed clearer communication about return policies at the point of purchase. While this represents one data point, it provides direct evidence of the phenomenon the insight describes, making it relevant counter-evidence to the broader claim about lack of communication."
+    },
+    {
+      "statement": "Refund and dispute resolution is the most acute and systemic frustration: customers report being den",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_14334989623",
+        "appstore_14279456526",
+        "reddit_1i3ic71",
+        "reddit_1hhqpl9",
+        "reddit_1g8y6sa",
+        "reddit_10yeflo"
+      ],
+      "explanation": "Several items contradict the insight's focus on refund and dispute resolution as the \"most acute and systemic frustration.\" \n\nContradicting items:\n1. [appstore_14334989623] - Positive review praising the app and deals, only minor freshness concern\n2. [appstore_14279456526] - Satisfied customer using app for 3 months and happy\n3. [reddit_1i3ic71] - Unrelated to refunds/disputes (appears to be about employment inquiry)\n4. [reddit_1hhqpl9] - About delivery charge variance, not refund/dispute resolution\n5. [reddit_1g8y6sa] - About antitrust probe, unrelated to refund/dispute issues\n6. [reddit_10yeflo] - About business strategy and quarterly results, not customer refund/dispute frustration\n\nThese items either express satisfaction, discuss unrelated topics (pricing/business strategy), or are positively framed, and therefore do not support the specific insight about refund and dispute resolution being the primary customer frustration."
+    },
+    {
+      "statement": "Product integrity issues—especially rotten/wilted produce, underweight items, and counterfeit/fake g",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13943066086",
+        "play_1135298a-341b-42ae-982f-43be00cb24ff",
+        "appstore_13013706139",
+        "appstore_13592373638",
+        "appstore_12985394956"
+      ],
+      "explanation": "These items contain positive reviews praising Blinkit's service and delivery quality without any mention of product integrity issues. They contradict the insight by presenting satisfied users who have not experienced rotten/wilted produce, underweight items, or counterfeit goods. These represent positive customer experiences that stand in contrast to the claimed \"recurring frustration\" and \"deliberate scam at scale.\""
+    },
+    {
+      "statement": "Users perceive pricing as opaque and inflated relative to local markets/competitors, citing hidden d",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13933124837",
+        "reddit_mo1smaa",
+        "appstore_14293011907",
+        "appstore_12974989339",
+        "reddit_1icj2um"
+      ],
+      "explanation": "These items contradict the insight by showing positive user perceptions of Blinkit pricing and service. Item [appstore_13933124837] explicitly praises the price and vouchers as \"absolutely 10/10\". Item [reddit_1icj2um] shows a user willing to purchase on Blinkit despite Amazon being overpriced, and found it \"worth it.\" Items [appstore_14293011907] and [appstore_12974989339] express general satisfaction without pricing complaints. Item [reddit_mo1smaa] explicitly states preference for Blinkit over competitors. These directly contradict the claim that users universally perceive pricing as opaque and inflated."
+    },
+    {
+      "statement": "The available evidence does not clearly identify specific user segments (e.g., by age, city, income,",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_m80ilhe",
+        "reddit_mguslft",
+        "reddit_1gn9l1r"
+      ],
+      "explanation": "These items provide evidence that contradicts the insight. [reddit_m80ilhe] explicitly references comparison behavior across multiple quick-commerce apps (instamart, blinkit, zepto, ola), showing users actively comparing options. [reddit_mguslft] discusses differences between Zepto and Blinkit, indicating comparative knowledge. [reddit_1gn9l1r] presents a direct price comparison across three apps (Zepto, Blinkit, Big Basket), demonstrating user awareness of multi-app options and pricing differences. These items show that some evidence does reference comparison behavior and multi-app usage, even if limited."
+    },
+    {
+      "statement": "Negative experiences such as unexplained order cancellations may be a trigger for users to seek out ",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_mia8di8",
+        "appstore_14095568854"
+      ],
+      "explanation": "These items provide direct evidence that contradicts the insight's claim that negative experiences are \"only weakly inferable\" and \"not directly stated.\" The item reddit_mia8di8 explicitly compares Zepto unfavorably to Blinkit due to price differences, directly stating app comparison behavior triggered by a negative experience. The item appstore_14095568854 describes repeated order cancellations and refund issues - a negative experience similar to the one mentioned in the insight - and while it doesn't explicitly mention seeking alternatives, it demonstrates the exact type of substantive complaint from which app-switching behavior would be more than weakly inferable. These items show that users do directly state comparisons and complaints about negative experiences, contradicting the insight's characterization that such behavior is only weakly inferable."
+    },
+    {
+      "statement": "Positive, satisfied users (rating=5, praising speed/UX/reliability) do not show evidence of active e",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_1i910bz",
+        "reddit_mkhpd9n"
+      ],
+      "explanation": "Both items show explicit evidence of active experimentation with multiple platforms, directly contradicting the insight. reddit_1i910bz explicitly mentions \"Blinkit/Zepto/Instamart/Flipkart minute\" as alternative options being compared. reddit_mkhpd9n shows a user actively praising Zepto as \"the best online app to order from\" and discussing delivery fees strategically—evidence of multi-app comparison behavior rather than single-app loyalty language. These represent satisfied users engaging in active cross-platform comparison."
+    },
+    {
+      "statement": "Investors and market observers consistently express a need for clearer, more timely financial transp",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "reddit_10xxwm2"
+      ],
+      "explanation": "The item reddit_10xxwm2 directly contradicts the insight. It discusses financial transparency and disclosure around Blinkit's financial performance within Zomato (mentioning \"bumper profits in food delivery\" and \"75% YoY revenue growth\" for Zomato, with losses from Blinkit acquisition). This is exactly the type of financial/investor-focused informational need that the insight claims is unmet - an investor is actively seeking and discussing Blinkit's financial performance data and its impact on parent company Zomato. This demonstrates that the informational/governance transparency need DOES exist among market observers, which is the core claim of the insight."
+    },
+    {
+      "statement": "There is a recurring skepticism about the sustainability of Blinkit's discount-heavy, loss-making bu",
+      "has_counter_evidence": false,
+      "contradicting_item_ids": [],
+      "explanation": "None of the provided items directly contradict the insight about skepticism regarding Blinkit's unsustainable, discount-heavy, loss-making business model and unmet need for demonstrably sustainable unit economics. \n\nThe items consist of: customer service complaints (appstore_12947138752, appstore_14192661085, reddit_1jn8m29, play_9fbd241f-a75d-4bf7-9de2-dc764af475c2), positive product reviews (reddit_m7oeivi, play_cff30d09-ca7c-4b3c-9f3c-2e6b240bd928, appstore_13400407208), operational news (reddit_1jzm7w6), and price/usage comparisons (reddit_m9lm2t8, reddit_1irc155, reddit_mia8di8). While some items express satisfaction with the service (fast delivery, good app), none explicitly argue that Blinkit has achieved sustainable, profitable unit economics or that its loss-making model is sustainable without continued subsidies. The items do not present evidence that contradicts the skepticism about the business model's fundamental sustainability."
+    },
+    {
+      "statement": "Users highlight an unmet need around the ethical/legal use of public infrastructure (roads, footpath",
+      "has_counter_evidence": true,
+      "contradicting_item_ids": [
+        "appstore_13751338935",
+        "reddit_mrhqzki",
+        "play_75bdb0f8-1fb3-4f42-a102-9a03d3ec2ad6",
+        "reddit_mmwwbad",
+        "reddit_1jr39qw",
+        "reddit_1ie4m9w",
+        "appstore_13152140930",
+        "play_b862c64a-c902-45e6-bc44-8a58c7e9df4e",
+        "appstore_14258431043",
+        "reddit_mc4yhv4",
+        "reddit_1i0cd5q",
+        "appstore_13592448688",
+        "reddit_mk9nbdr",
+        "reddit_m98936r",
+        "appstore_12995734662"
+      ]
+    }
+  ],
+  "human_spot_check": "See spotcheck_worksheet.csv — fill in manually, then compute agreement rate."
+}
