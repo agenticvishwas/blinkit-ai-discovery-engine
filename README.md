@@ -1,9 +1,15 @@
 # Blinkit Discovery Engine
 
-Part 1 deliverable: an AI-powered pipeline that gathers real user feedback
-about Blinkit from four public sources and turns it into evidence-backed
-answers to the 8 research questions in [`../docs/part1.md`](../docs/part1.md)
-— before any solution is proposed (that's Part 2).
+An AI-powered pipeline that gathers real user feedback about Blinkit from
+four public sources and turns it into evidence-backed answers to the 8
+research questions in [`docs/part1.md`](docs/part1.md) — plus a Streamlit
+app (`chat_app.py`) that puts those answers behind an evidence-grounded RAG
+chat, a live dashboard, and a one-click way to re-run the pipeline itself.
+
+This is the Part 1 (+ prototype) codebase of a 4-part case study; Parts 2-4
+are documented separately under [`docs/`](#case-study-parts-2-4) — validating
+these AI-generated insights against real user interviews, defining the root
+problem, and proposing an MVP.
 
 ## Why these design choices
 
@@ -32,7 +38,7 @@ flowchart LR
 
     RAW[("data/raw/*.jsonl")]
 
-    subgraph Processing["Processing — pipeline/"]
+    subgraph Processing["Processing — pipeline/, orchestrated by run_pipeline.py"]
         direction TB
         NORM["normalize.py"]
         TAG["tag_extraction.py"]
@@ -45,11 +51,16 @@ flowchart LR
     subgraph AI["AI / ML services"]
         direction TB
         HAIKU["Claude Haiku<br/>tagging · cluster labeling · counter-evidence"]
-        SONNET["Claude Sonnet<br/>insight synthesis"]
+        SONNET["Claude Sonnet<br/>insight synthesis · RAG chat · hypotheses"]
         LOCAL["sentence-transformers + HDBSCAN<br/>local, no API cost"]
     end
 
     OUT[("data/processed, data/themes,<br/>data/insights")]
+
+    subgraph App["Application — chat_app.py (Streamlit)"]
+        direction TB
+        UI["💬 Chat · 📊 Dashboard<br/>📋 Report · 🔮 Hypotheses · ⚙️ Run Analysis"]
+    end
 
     SP --> RAW
     SA --> RAW
@@ -63,11 +74,17 @@ flowchart LR
     CLUS -. calls .-> HAIKU
     SYN -. calls .-> SONNET
     VAL -. calls .-> HAIKU
+
+    OUT --> UI
+    UI -. RAG chat + hypotheses .-> SONNET
+    UI -. "⚙️ Run Analysis" triggers .-> Processing
 ```
 
 `run_pipeline.py` orchestrates every stage in `Processing` in order (and the
 four scrapers before it), so the whole system can also be run as one command
-— see [Running it](#running-it).
+— see [Running it](#running-it). `chat_app.py` sits on top of `data/` and can
+also trigger `run_pipeline.py` itself as a subprocess from its "Run Analysis"
+tab — see [RAG chat (Streamlit)](#rag-chat-streamlit).
 
 ## 1. How the workflow gathers and analyzes data
 
@@ -161,7 +178,7 @@ flowchart TD
     A["4 public sources<br/>Play Store · App Store · Reddit · MouthShut"] --> B["Scrape<br/>scrapers/*.py"]
     B --> C["818 raw items<br/>data/raw/*.jsonl"]
     C --> D["Normalize<br/>dedupe · PII-strip · lang-filter<br/>normalize.py"]
-    D --> E["588 clean items<br/>data/processed/corpus.jsonl"]
+    D --> E["587 clean items<br/>data/processed/corpus.jsonl"]
 
     E --> F["Open coding<br/>Claude Haiku, 1 call/item<br/>tag_extraction.py"]
     F --> G["1,388 unique tags<br/>data/themes/tags.jsonl"]
@@ -191,8 +208,8 @@ Real numbers from the pipeline run in `data/`, not illustrative estimates:
 | Stage | Result |
 |---|---|
 | Raw scraped | 818 items (200 Play Store, 200 App Store, 400 Reddit, 18 MouthShut) |
-| After cleaning/dedup | 588 items (`normalize.py` dropped 172 low-signal, 33 non-English, 25 duplicates) |
-| Tags extracted | 588/588 items, 1,388 unique tags |
+| After cleaning/dedup | 587 items (`normalize.py` dropped 172 low-signal, 33 non-English, 26 duplicates) |
+| Tags extracted | 587/587 items, 1,388 unique tags |
 | Themes found | 54 named themes (982 tags fell into no cluster — HDBSCAN correctly leaves genuinely one-off tags unclustered rather than forcing them into a theme) |
 | Insights synthesized | 24 (1-3 per research question, all 8 questions covered) |
 
@@ -211,10 +228,9 @@ The self-consistency number in particular is a real, useful finding: it argues f
 ## Running it
 
 ```bash
-cd discovery_engine
 python -m venv .venv && .venv/Scripts/activate  # or source .venv/bin/activate on Mac/Linux
 pip install -r requirements.txt
-cp .env.example .env  # fill in ANTHROPIC_API_KEY
+echo ANTHROPIC_API_KEY=sk-ant-... > .env      # create .env with your key
 python run_pipeline.py                       # full run
 python run_pipeline.py --tag-sample 20       # cheap sanity-check run first
 python run_pipeline.py --skip-scrape         # reuse existing data/raw/*.jsonl
@@ -256,6 +272,30 @@ knowledge about Blinkit.
 ```bash
 streamlit run chat_app.py
 ```
+
+**Request-time workflow** — distinct from the offline pipeline above: this
+runs synchronously per chat turn, not as a batch job.
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant App as chat_app.py
+    participant Emb as sentence-transformers<br/>(local, cached index)
+    participant Claude as Claude Sonnet
+
+    U->>App: Ask a question (or click a suggested research question)
+    App->>Emb: encode(question)
+    Emb-->>App: query embedding
+    App->>App: cosine-similarity top-10<br/>over the scope's pre-built corpus index
+    App->>Claude: system prompt (insights summary)<br/>+ history + question + top-10 quotes
+    Claude-->>App: streamed answer with inline [quote_id] citations
+    App-->>U: streamed answer + "Evidence" expander (the exact quotes used)
+```
+
+The same `retrieve()` step also grounds the 🔮 Hypotheses tab, except there
+Claude is asked (via forced tool-use, not streaming) to extrapolate *beyond*
+the retrieved evidence rather than answer strictly from it — see the
+Hypotheses tab description below.
 
 - **Retrieval**: corpus embedded locally with the same `sentence-transformers`
   model used for clustering (no extra API cost), cosine-similarity top-10 per
@@ -323,10 +363,28 @@ The app has five tabs, all scoped to the same sidebar selector:
   output line arrived in 0.2s (not buffered until the end) and the process
   completed cleanly.
 
-To make this a public URL rather than a local one: push this repo to GitHub
-and connect it at [share.streamlit.io](https://share.streamlit.io) (Streamlit
-Community Cloud) — not done here, since there's no git remote configured for
-this project yet.
+To make this a public URL rather than a local one: connect this repo at
+[share.streamlit.io](https://share.streamlit.io) (Streamlit Community
+Cloud) — not done yet, but the repo is already on GitHub
+([agenticvishwas/blinkit-ai-discovery-engine](https://github.com/agenticvishwas/blinkit-ai-discovery-engine)),
+so nothing else blocks it.
+
+## Case study parts 2-4
+
+This README and codebase cover Part 1 (the discovery engine) plus the
+`chat_app.py` prototype. The rest of the case study is written up as docs,
+not code:
+
+| Part | Doc | What it does |
+|---|---|---|
+| 1 | [`docs/part1.md`](docs/part1.md) | The 8 research questions this whole engine answers |
+| 2 | [`docs/part2.md`](docs/part2.md) | 6 primary interviews (Trust-Ready young-professional segment) validating the AI-generated insights against real people |
+| 3 | [`docs/part3-problem-definition.md`](docs/part3-problem-definition.md) | Reconciles Part 1's insights against the Part 2 interviews insight-by-insight (confirmed / challenged / sharpened), then defines the root problem and target segment |
+| 4 | [`docs/part4-mvp-proposal.md`](docs/part4-mvp-proposal.md) | Three MVP options scored in a decision matrix; recommends an **Occasion Concierge Agent** — a conversational agent that extends `chat_app.py`'s retrieval stack to curate occasion-based collections with trust-grounded rationale. Proposed and scoped, **not yet built** — no `concierge_app.py` exists in this repo yet |
+
+Supporting docs: [`docs/problemStatement.md`](docs/problemStatement.md) (the
+original assignment brief) and [`docs/user-research.md`](docs/user-research.md)
+(raw interview transcripts backing Part 2/3).
 
 ## Known limitations (lean-scope, by design)
 
